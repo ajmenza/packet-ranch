@@ -1,0 +1,42 @@
+# --- Build output ---
+target/
+out/
+build/
+
+# --- Maven wrapper ---
+.mvn/wrapper/maven-wrapper.jar
+
+# --- IDEs ---
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+.project
+.classpath
+.settings/
+
+# --- Logs & temp files ---
+*.log
+logs/
+hs_err_pid*
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# --- OS ---
+*.tmp
+*.bak
+
+# --- Docker ---
+/infra/compose/*.env
+/.docker
+
+# --- Generated sources ---
+generated-sources/
+
+# --- Node/Frontend (future-proof) ---
+node_modules/
+dist/
+EOF
